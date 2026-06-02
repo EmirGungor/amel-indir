@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amel'i İndir — İslami Yaşam Asistanı</title>
+  <meta name="description" content="Amel — namaz vakitleri, Kur'an-ı Kerim, zikir ve günlük ayetler tek uygulamada. Ücretsiz indir.">
+
+  <!-- Open Graph: link paylaşılırsa güzel önizleme -->
+  <meta property="og:title" content="Amel — İslami Yaşam Asistanı">
+  <meta property="og:description" content="Dünya telaşına ara ver, Amel ile huzura er. Ücretsiz indir.">
+  <meta property="og:type" content="website">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 30%, #0a3a2c 0%, #001711 70%);
+      color: #F5F1E8;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      text-align: center;
+    }
+    .wrap { width: 100%; max-width: 360px; }
+    .logo {
+      font-size: 42px;
+      font-weight: 700;
+      color: #E9C349;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .divider {
+      width: 48px; height: 2px; background: #E9C349;
+      margin: 10px auto 18px;
+    }
+    .tagline {
+      font-size: 17px; color: #D4C9A8; font-style: italic;
+      margin-bottom: 6px; line-height: 1.4;
+      font-family: Georgia, serif;
+    }
+    .sub {
+      font-size: 14px; color: #9B9176; margin-bottom: 34px;
+    }
+    a.btn {
+      display: flex; align-items: center; justify-content: center;
+      gap: 10px;
+      width: 100%; padding: 17px;
+      margin: 11px 0; border-radius: 16px;
+      font-size: 17px; font-weight: 600; text-decoration: none;
+      transition: transform 0.1s ease;
+    }
+    a.btn:active { transform: scale(0.97); }
+    .ios {
+      background: #E9C349; color: #001711;
+      box-shadow: 0 6px 18px rgba(233,195,73,0.25);
+    }
+    .android {
+      background: rgba(255,255,255,0.06);
+      color: #F5F1E8;
+      border: 1px solid rgba(233,195,73,0.4);
+    }
+    .icon { font-size: 22px; }
+    .foot { margin-top: 30px; font-size: 12px; color: #6b7570; }
+    .detecting { font-size: 13px; color: #9B9176; margin-bottom: 18px; min-height: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">Amel</div>
+    <div class="divider"></div>
+    <div class="tagline">Dünya telaşına ara ver,<br>Amel ile huzura er.</div>
+    <div class="sub">Namaz vakitleri · Kur'an-ı Kerim · zikir · günlük ayet</div>
+
+    <div class="detecting" id="detecting"></div>
+
+    <a class="btn ios" href="https://apps.apple.com/tr/app/amel-i-slami-ya%C5%9Fam-asistan%C4%B1/id6766641007?l=tr">
+      <span class="icon"></span> iPhone için indir
+    </a>
+    <a class="btn android" href="https://play.google.com/store/apps/details?id=com.amel.app">
+      <span class="icon">▶</span> Android için indir
+    </a>
+
+    <div class="foot">Ücretsiz indir · App Store & Google Play</div>
+  </div>
+
+  <script>
+    // Cihazı algıla → doğru mağazaya OTOMATİK yönlendir.
+    // Algılanamazsa (masaüstü vb.) iki buton ekranda kalır.
+    (function () {
+      var ua = navigator.userAgent || navigator.vendor || window.opera;
+      var ios = /iPhone|iPad|iPod/i.test(ua) && !window.MSStream;
+      var android = /android/i.test(ua);
+      var iosUrl = "https://apps.apple.com/tr/app/amel-i-slami-ya%C5%9Fam-asistan%C4%B1/id6766641007?l=tr";
+      var androidUrl = "https://play.google.com/store/apps/details?id=com.amel.app";
+      var el = document.getElementById("detecting");
+
+      if (ios) {
+        el.textContent = "App Store'a yönlendiriliyorsun…";
+        window.location.href = iosUrl;
+      } else if (android) {
+        el.textContent = "Google Play'e yönlendiriliyorsun…";
+        window.location.href = androidUrl;
+      } else {
+        el.textContent = "Telefonunu seç:";
+      }
+    })();
+  </script>
+</body>
+</html>
