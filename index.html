@@ -1,114 +1,203 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amel'i İndir — İslami Yaşam Asistanı</title>
-  <meta name="description" content="Amel — namaz vakitleri, Kur'an-ı Kerim, zikir ve günlük ayetler tek uygulamada. Ücretsiz indir.">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Amel'i İndir — İslami Yaşam Asistanı</title>
+<meta name="description" content="Namaz vakitleri, Kur'an-ı Kerim, zikir ve günlük ayet. Amel ile gününe huzur kat. Ücretsiz indir." />
 
-  <!-- Open Graph: link paylaşılırsa güzel önizleme -->
-  <meta property="og:title" content="Amel — İslami Yaşam Asistanı">
-  <meta property="og:description" content="Dünya telaşına ara ver, Amel ile huzura er. Ücretsiz indir.">
-  <meta property="og:type" content="website">
+<!-- Open Graph (WhatsApp / Telegram / Twitter / iMessage önizlemesi) -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Amel — İslami Yaşam Asistanı" />
+<meta property="og:description" content="Namaz vakitleri · Kur'an-ı Kerim · zikir · günlük ayet. Ücretsiz indir." />
+<meta property="og:url" content="https://amel-indir.netlify.app/" />
+<!-- 1200x630 görsel: site köküne og.png yükle (yoksa önizlemede görsel çıkmaz) -->
+<meta property="og:image" content="https://amel-indir.netlify.app/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Amel — İslami Yaşam Asistanı" />
+<meta name="twitter:description" content="Namaz vakitleri · Kur'an-ı Kerim · zikir · günlük ayet. Ücretsiz indir." />
+<meta name="twitter:image" content="https://amel-indir.netlify.app/og.png" />
 
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at 50% 30%, #0a3a2c 0%, #001711 70%);
-      color: #F5F1E8;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 28px;
-      text-align: center;
-    }
-    .wrap { width: 100%; max-width: 360px; }
-    .logo {
-      font-size: 42px;
-      font-weight: 700;
-      color: #E9C349;
-      letter-spacing: 0.5px;
-      margin-bottom: 6px;
-      font-family: Georgia, "Times New Roman", serif;
-    }
-    .divider {
-      width: 48px; height: 2px; background: #E9C349;
-      margin: 10px auto 18px;
-    }
-    .tagline {
-      font-size: 17px; color: #D4C9A8; font-style: italic;
-      margin-bottom: 6px; line-height: 1.4;
-      font-family: Georgia, serif;
-    }
-    .sub {
-      font-size: 14px; color: #9B9176; margin-bottom: 34px;
-    }
-    a.btn {
-      display: flex; align-items: center; justify-content: center;
-      gap: 10px;
-      width: 100%; padding: 17px;
-      margin: 11px 0; border-radius: 16px;
-      font-size: 17px; font-weight: 600; text-decoration: none;
-      transition: transform 0.1s ease;
-    }
-    a.btn:active { transform: scale(0.97); }
-    .ios {
-      background: #E9C349; color: #001711;
-      box-shadow: 0 6px 18px rgba(233,195,73,0.25);
-    }
-    .android {
-      background: rgba(255,255,255,0.06);
-      color: #F5F1E8;
-      border: 1px solid rgba(233,195,73,0.4);
-    }
-    .icon { font-size: 22px; }
-    .foot { margin-top: 30px; font-size: 12px; color: #6b7570; }
-    .detecting { font-size: 13px; color: #9B9176; margin-bottom: 18px; min-height: 18px; }
-  </style>
+<link rel="canonical" href="https://amel-indir.netlify.app/" />
+<!-- favicon: site köküne favicon.png + apple-touch-icon.png ekle -->
+<link rel="icon" href="/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="theme-color" content="#08160d" />
+
+<!-- ===== Google Analytics 4 ===== -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1YTQ1DMFWN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1YTQ1DMFWN');
+</script>
+
+<style>
+  :root{
+    --bg1:#0d2818; --bg2:#08160d; --gold:#d4af37; --gold-soft:#c9a227;
+    --cream:#f5f0e6; --muted:#b9c4b6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:radial-gradient(120% 120% at 50% 0%, var(--bg1) 0%, var(--bg2) 70%);
+    color:var(--cream); min-height:100%;
+    display:flex; align-items:center; justify-content:center;
+    padding:32px 20px; -webkit-font-smoothing:antialiased;
+  }
+  .card{width:100%; max-width:380px; text-align:center}
+  .wordmark{
+    font-family:Georgia,"Times New Roman",serif; font-size:46px; font-weight:700;
+    letter-spacing:1px; color:var(--gold); line-height:1;
+  }
+  .rule{width:54px; height:2px; background:var(--gold-soft); opacity:.7; margin:18px auto 16px; border-radius:2px}
+  .tagline{font-family:Georgia,serif; font-style:italic; font-size:17px; color:var(--cream); opacity:.92; line-height:1.5}
+  .features{font-size:13px; color:var(--muted); margin-top:14px; letter-spacing:.2px}
+  .status{font-size:12.5px; color:var(--gold-soft); margin:22px 0 14px; min-height:16px}
+  .btns{display:flex; flex-direction:column; gap:12px; margin-top:6px}
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:10px;
+    width:100%; padding:15px 18px; border-radius:14px; cursor:pointer;
+    font-size:16px; font-weight:600; text-decoration:none; border:1px solid rgba(245,240,230,.18);
+    background:rgba(245,240,230,.06); color:var(--cream);
+    transition:transform .12s ease, background .12s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn.primary{background:var(--gold); color:#1a1205; border-color:var(--gold)}
+  .btn svg{width:22px; height:22px; flex:0 0 auto}
+  .secondary-link{display:inline-block; margin-top:16px; font-size:13px; color:var(--muted); text-decoration:underline; cursor:pointer; background:none; border:none}
+  .desktop-only{display:none}
+  .qr{margin:18px auto 0; width:170px; height:170px; background:#fff; border-radius:14px; padding:10px}
+  .qr img{width:100%; height:100%; display:block}
+  .qr-cap{font-size:12.5px; color:var(--muted); margin-top:10px}
+  .footer{font-size:12px; color:var(--muted); opacity:.8; margin-top:26px}
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="logo">Amel</div>
-    <div class="divider"></div>
-    <div class="tagline">Dünya telaşına ara ver,<br>Amel ile huzura er.</div>
-    <div class="sub">Namaz vakitleri · Kur'an-ı Kerim · zikir · günlük ayet</div>
+  <main class="card">
+    <div class="wordmark">Amel</div>
+    <div class="rule"></div>
+    <p class="tagline">Dünya telaşına ara ver,<br/>Amel ile huzura er.</p>
+    <p class="features">Namaz vakitleri · Kur'an-ı Kerim · zikir · günlük ayet</p>
 
-    <div class="detecting" id="detecting"></div>
+    <p class="status" id="status">&nbsp;</p>
 
-    <a class="btn ios" href="https://apps.apple.com/tr/app/amel-i-slami-ya%C5%9Fam-asistan%C4%B1/id6766641007?l=tr">
-      <span class="icon"></span> iPhone için indir
-    </a>
-    <a class="btn android" href="https://play.google.com/store/apps/details?id=com.amel.app">
-      <span class="icon">▶</span> Android için indir
-    </a>
+    <div class="btns" id="btns">
+      <a class="btn primary" id="btnIos" href="#" rel="nofollow">
+        <svg viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zM255.9 86.3c30.3-36 27.6-68.9 26.7-80.7-26.8 1.6-57.8 18.3-75.5 38.9-19.5 22.1-31 49.4-28.5 80.1 29 2.2 55.5-12.7 77.3-38.3z"/></svg>
+        App Store'dan indir
+      </a>
+      <a class="btn" id="btnAndroid" href="#" rel="nofollow">
+        <svg viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l220.7-221.3 60.1 60.1L104.6 499z"/></svg>
+        Google Play'den indir
+      </a>
+    </div>
 
-    <div class="foot">Ücretsiz indir · App Store & Google Play</div>
-  </div>
+    <button class="secondary-link" id="otherOs" style="display:none"></button>
 
-  <script>
-    // Cihazı algıla → doğru mağazaya OTOMATİK yönlendir.
-    // Algılanamazsa (masaüstü vb.) iki buton ekranda kalır.
-    (function () {
-      var ua = navigator.userAgent || navigator.vendor || window.opera;
-      var ios = /iPhone|iPad|iPod/i.test(ua) && !window.MSStream;
-      var android = /android/i.test(ua);
-      var iosUrl = "https://apps.apple.com/tr/app/amel-i-slami-ya%C5%9Fam-asistan%C4%B1/id6766641007?l=tr";
-      var androidUrl = "https://play.google.com/store/apps/details?id=com.amel.app";
-      var el = document.getElementById("detecting");
+    <!-- Masaüstü ziyaretçi: QR ile telefona geç -->
+    <div class="desktop-only" id="desktopBlock">
+      <div class="qr"><img id="qrImg" alt="Amel QR" loading="lazy" /></div>
+      <p class="qr-cap">Telefonunla okut, doğru mağaza açılsın</p>
+    </div>
 
-      if (ios) {
-        el.textContent = "App Store'a yönlendiriliyorsun…";
-        window.location.href = iosUrl;
-      } else if (android) {
-        el.textContent = "Google Play'e yönlendiriliyorsun…";
-        window.location.href = androidUrl;
-      } else {
-        el.textContent = "Telefonunu seç:";
-      }
-    })();
-  </script>
+    <p class="footer">Ücretsiz indir · App Store &amp; Google Play</p>
+  </main>
+
+<script>
+(function(){
+  "use strict";
+
+  // ---- Mağaza linkleri ----
+  var APPSTORE = "https://apps.apple.com/tr/app/amel-i-slami-ya%C5%9Fam-asistan%C4%B1/id6766641007?l=tr";
+  var PLAY     = "https://play.google.com/store/apps/details?id=com.amel.app";
+
+  // ---- Gelen UTM'leri yakala (Meta reklamından) ----
+  var params = new URLSearchParams(location.search);
+  var utm = {};
+  ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(function(k){
+    if (params.get(k)) utm[k] = params.get(k);
+  });
+  var utmSource = utm.utm_source || "landing";
+  var utmCampaign = utm.utm_campaign || "amel_landing";
+
+  // App Store: kampanya token'ı (App Analytics web referrer)
+  function appStoreUrl(){
+    return APPSTORE + "&ct=" + encodeURIComponent(utmSource + "_" + utmCampaign) + "&mt=8";
+  }
+  // Play: install referrer (Play Console kaynağı görür)
+  function playUrl(){
+    var ref = "utm_source=" + (utm.utm_source||"meta") +
+              "&utm_medium=" + (utm.utm_medium||"paid_social") +
+              "&utm_campaign=" + utmCampaign +
+              (utm.utm_content ? "&utm_content=" + utm.utm_content : "");
+    return PLAY + "&referrer=" + encodeURIComponent(ref);
+  }
+
+  // ---- OS tespiti ----
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+              (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1); // iPadOS
+  var isAndroid = /Android/i.test(ua);
+  var os = isIOS ? "ios" : (isAndroid ? "android" : "desktop");
+
+  var statusEl = document.getElementById("status");
+  var btnIos = document.getElementById("btnIos");
+  var btnAndroid = document.getElementById("btnAndroid");
+  var otherOs = document.getElementById("otherOs");
+
+  btnIos.href = appStoreUrl();
+  btnAndroid.href = playUrl();
+
+  // GA4: hangi OS geldi
+  gtag('event', 'os_detected', { os_detected: os, utm_source: utmSource, utm_campaign: utmCampaign });
+
+  // ---- Mağazaya git (event garanti gönderilir, sonra yönlendir) ----
+  function go(store, url, ev){
+    if (ev) ev.preventDefault();
+    var done = false;
+    function nav(){ if(done) return; done = true; location.replace(url); } // replace → geri-tuşu tuzağı yok
+    gtag('event', 'store_click', {
+      store: store, os_detected: os,
+      utm_source: utmSource, utm_campaign: utmCampaign,
+      transport_type: 'beacon', event_callback: nav
+    });
+    setTimeout(nav, 800); // gtag yüklenmediyse yedek
+  }
+
+  btnIos.addEventListener("click", function(e){ go("app_store", appStoreUrl(), e); });
+  btnAndroid.addEventListener("click", function(e){ go("google_play", playUrl(), e); });
+
+  // ---- Akıllı yönlendirme + butonları düzenle ----
+  if (os === "ios"){
+    btnAndroid.style.display = "none";
+    otherOs.style.display = "inline-block";
+    otherOs.textContent = "Android mı kullanıyorsun?";
+    otherOs.addEventListener("click", function(e){ go("google_play", playUrl(), e); });
+    statusEl.textContent = "App Store açılıyor…";
+    go("app_store", appStoreUrl()); // otomatik
+  } else if (os === "android"){
+    btnIos.classList.remove("primary");
+    btnAndroid.classList.add("primary");
+    btnIos.style.display = "none";
+    otherOs.style.display = "inline-block";
+    otherOs.textContent = "iPhone mı kullanıyorsun?";
+    otherOs.addEventListener("click", function(e){ go("app_store", appStoreUrl(), e); });
+    statusEl.textContent = "Google Play açılıyor…";
+    go("google_play", playUrl()); // otomatik
+  } else {
+    // Masaüstü: iki rozet + QR (otomatik yönlendirme yok)
+    statusEl.textContent = "Telefonunu seç:";
+    document.getElementById("desktopBlock").style.display = "block";
+    var here = location.origin + location.pathname + location.search;
+    document.getElementById("qrImg").src =
+      "https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=0&data=" + encodeURIComponent(here);
+  }
+})();
+</script>
 </body>
 </html>
